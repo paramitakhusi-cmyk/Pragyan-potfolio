@@ -413,3 +413,54 @@ footer {
         max-width: 400px;
     }
 }
+/* Download PDF Button */
+
+.download-btn {
+    border: 2px solid #38bdf8;
+    cursor: pointer;
+    margin-left: 12px;
+    font-size: 15px;
+}
+
+.download-btn:hover {
+    background: white;
+    color: #0f172a;
+}
+/* PDF Print Settings */
+
+@media print {
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    header, footer {
+        display: none;
+    }
+
+    section {
+        break-inside: avoid;
+    }
+
+    .btn {
+        display: none;
+    }
+
+    .about,
+    .skills,
+    .experience,
+    .contact {
+        background: white;
+    }
+
+    .about p,
+    .project-card p,
+    .education-card p,
+    .experience-card p,
+    .skill-card p,
+    .contact-text {
+        color: black;
+    }
+
+}
