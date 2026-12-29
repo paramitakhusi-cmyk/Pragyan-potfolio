@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e5e7eb;
+    padding: 20px;
+}
+
+.resume {
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-top: 10px solid #c5a04b;
+    border-bottom: 10px solid #c5a04b;
+}
+
+/* Header */
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.logo {
+    width: 110px;
+    height: 110px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #061c35;
+    color: white;
+    border: 4px double #d4af5a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 35px;
+}
+
+.header-text {
+    flex: 1;
+    text-align: center;
+}
+
+.header-text h1 {
+    color: #061c35;
+    font-family: Georgia, serif;
+    font-size: 34px;
+}
+
+.header-text h3 {
+    color: #b28b35;
+    letter-spacing: 5px;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+.gold-line {
+    width: 85%;
+    height: 2px;
+    background: #c5a04b;
+    margin: 12px auto;
+}
+
+/* Contact */
+
+.contact {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #061c35;
+    margin-bottom: 25px;
+}
+
+/* Main Layout */
+
+.main {
+    display: grid;
+    grid-template-columns: 40% 60%;
+}
+
+.left-side {
+    background: #061c35;
+    color: white;
+    padding: 25px;
+    border-radius: 12px 0 0 12px;
+    border-bottom: 5px solid #c5a04b;
+}
+
+.right-side {
+    background: white;
+    color: #222;
+    padding: 30px;
+    border-bottom: 5px solid #c5a04b;
+}
+
+/* Sections */
+
+section {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #c5a04b;
+}
+
+section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+section h2 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.left-side h2 {
+    color: white;
+    border: 1px solid #c5a04b;
+    padding: 8px;
+    border-radius: 15px;
+    font-size: 15px;
+}
+
+.right-side h2 {
+    color: #061c35;
+    border-bottom: 2px solid #c5a04b;
+    padding-bottom: 8px;
+}
+
+p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+li {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+li::marker {
+    color: #c5a04b;
+}
+
+/* Education */
+
+.education {
+    border-left: 2px solid #c5a04b;
+    padding-left: 15px;
+    margin: 15px 0;
+}
+
+.education h4 {
+    color: #d4af5a;
+}
+
+.education small {
+    color: #dddddd;
+}
+
+/* Skills */
+
+.skills {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Certificates */
+
+.certificate {
+    margin-bottom: 15px;
+}
+
+.certificate h3::before {
+    content: "🏅 ";
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 5px;
+    }
+
+    .resume {
+        padding: 10px;
+    }
+
+    .header {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .logo {
+        width: 55px;
+        height: 55px;
+        font-size: 18px;
+    }
+
+    .header-text h1 {
+        font-size: 19px;
+    }
+
+    .header-text h3 {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .main {
+        grid-template-columns: 42% 58%;
+    }
+
+    .left-side,
+    .right-side {
+        padding: 12px;
+    }
+
+    section h2 {
+        font-size: 14px;
+    }
+
+    .left-side h2 {
+        font-size: 10px;
+        padding: 5px;
+    }
+
+    p, li {
+        font-size: 11px;
+    }
+
+    h3, h4 {
+        font-size: 12px;
+    }
+
+    .contact {
+        font-size: 9px;
+    }
+}
